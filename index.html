@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Job Recommendation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="logo">JobRecommender</div>
+
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Jobs</a></li>
+        <li><a href="#">Login</a></li>
+    </ul>
+
+    <button id="modeToggle" class="theme-btn">🌙</button>
+
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>The Smart Way to Find Your Next Job</h1>
+        <p>Helping users match skills, experience, and preferences with suitable jobs</p>
+    </div>
+</section>
+
+<!-- Preferences Section -->
+<section class="preferences">
+    <h2>Enter Your Preferences</h2>
+
+    <div class="pref-fields">
+       <input 
+    type="text" 
+    id="skillsInput"
+    placeholder="Skills * (e.g. Java, Python)"
+    required
+>
+
+        <input 
+    type="text"
+    id="locationInput"
+    placeholder="Preferred Location *"
+    required
+>
+
+        <input type="number" id="experienceInput" placeholder="Experience (Years) *" required>
+
+        <input type="number" id="salaryInput" placeholder="Expected Salary (per annum in ₹)">
+
+        <small class="salary-hint">* Salary expected per annum (CTC)</small>
+        <button type="button">Find Jobs</button>
+
+    </div>
+</section>
+<!-- Job Recommendations Output -->
+<section class="results" id="results" style="display: none;">
+    <h2>Recommended Jobs</h2>
+
+    <div class="job-card">
+        <h3 id="jobTitle">Java Developer</h3>
+
+        <p>Location: <span id="jobLocation">Bengaluru</span></p>
+
+        <p>Heuristic Score: <strong id="scoreValue">0</strong></p>
+
+    </div>
+
+   
+</section>
+
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
